@@ -15,7 +15,9 @@ XML. Keep building geometry and the route identical in both language versions.
 Translate the entrance label, the small not-to-scale caption, the SVG title and
 description, and the image alternative text in each `contact.md`.
 
-- `base-map` contains the approximate building outline and corridor geometry.
+- `base-map` contains the corridor geometry and the `building-footprint` traced
+  from the map-view reference. The footprint also clips the interior and office
+  highlight to the exterior walls.
 - `street` positions rue Notre-Dame separately from the building. Keep a visible
   gap between its edges and the building outline.
 - `green-route` contains the white route backing, green dashed path, and office
@@ -23,8 +25,9 @@ description, and the image alternative text in each `contact.md`.
   route path when changing the route.
 - `labels` contains the entrance and office callouts and the schematic caption.
 
-The footprint and connecting passage were simplified from owner-supplied annotated
-map screenshots. Office geometry comes from the privately supplied corridor plan;
+The footprint follows the owner-supplied Google Maps map-view screenshot. The
+connecting passage follows the owner’s walkthrough and photos. Office geometry
+comes from the privately supplied corridor plan;
 other occupants' names and the private original are not included. This is a
 schematic visitor map, not a measured floor plan or emergency evacuation plan.
 Distances and the entrance connection remain approximate.
