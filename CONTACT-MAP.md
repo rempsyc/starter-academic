@@ -34,17 +34,22 @@ Distances and the entrance connection remain approximate.
 
 The corridor PDF covers only the first offices, not the entire wing. An
 owner-supplied exterior photo identifies U-1053 near the beginning of the longer
-corridor. The map therefore scales the partial office plan within the building
-outline and shows a schematic continuation beyond it, without inventing the
-remaining room layout. The photo establishes relative placement, not measured
-dimensions; keep those dimensions approximate until verified on site.
+corridor. The drawing shows nine regular bays on each side. Both rows begin
+at the wall junction beyond the stairs, and the upper row reaches farther
+into the wing. The tenth upper-side door opens into the student office from
+the same side of the main hall as the other upper offices. The hall turns
+across the far corner. Room widths are approximate.
+
+The walkthrough step counts are 7 for the entrance hall, 23 for the first
+hallway, 8 for the stair landing and 46 for the full office hallway. Use these
+to compare segment lengths. The green path ends at U-1053 before the far end.
 
 Written directions live in `config/_default/params.toml` (English) and
 `config/_default/languages.toml` (French). Keep them aligned with the maps:
 Notre-Dame entrance, both sets of vestibule doors, immediate left after the inner
 doors, door into the small landing, then the door on the left into the office
 corridor, with U-1053 on the right. The route stays on the same storey. Walkthrough
-photos establish this sequence. The lengths of the two halls are approximate.
+photos and video establish this sequence.
 
 ## Checking changes
 

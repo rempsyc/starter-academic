@@ -35,52 +35,48 @@
     <path id="building-seams" d="M1884 482L1762 612 M1304 664L1224 752 M1076 912L1042 880L880 1054" fill="none" stroke="#929292" stroke-width="2" />
     <g id="entrance-and-approach">
       <!-- Two door thresholds enclose the shallow entrance vestibule. -->
-      <path d="M1100 453V510L1295 719" fill="none" stroke="#222" stroke-width="65" stroke-linejoin="round" />
-      <path d="M1100 453V510L1295 719" fill="none" stroke="white" stroke-width="57" stroke-linejoin="round" />
+      <path d="M1100 453V530L1295 719" fill="none" stroke="#222" stroke-width="65" stroke-linejoin="round" />
+      <path d="M1100 453V530L1295 719" fill="none" stroke="white" stroke-width="57" stroke-linejoin="round" />
       <path d="M1068 453L1132 451" stroke="white" stroke-width="9" />
-      <path class="door" d="M1072 453H1090 M1110 453H1128 M1072 480V462Q1090 462 1090 480 M1128 480V462Q1110 462 1110 480" />
-      <path d="M1072 453H1128 M1072 480H1128" stroke="#777" stroke-width="2" stroke-dasharray="5 4" />
+      <path class="door" d="M1072 453H1090 M1110 453H1128 M1072 517V499Q1090 499 1090 517 M1128 517V499Q1110 499 1110 517" />
+      <path d="M1072 453H1128 M1072 517H1128" stroke="#777" stroke-width="2" stroke-dasharray="5 4" />
     </g>
     <g clip-path="url(#footprint-clip)">
-      <g id="corridor-continuation">
-        <path d="M1330 755L1700 385" fill="none" stroke="#777" stroke-width="35" />
-        <path d="M1330 755L1700 385" fill="none" stroke="white" stroke-width="32" />
-        <path d="M1675 387L1680 399L1692 404L1697 416 M1682 380L1687 392L1699 397L1704 409" fill="none" stroke="#777" stroke-width="2" />
-      </g>
-    </g>
-    <g clip-path="url(#footprint-clip)">
+      <!-- One student office occupies the corner at the end of the narrow wing. -->
+      <path class="room" d="M1546 406L1498 356L1628 222L1884 482L1762 612L1662 512L1659 515Z" />
       <g id="office-plan" transform="matrix(.18 .18 -.18 .18 1469.5 417.5)">
         <path d="M235 1265H650V1510H235Z" fill="white" />
-        <path class="room" d="M175 170H490V394H175Z M175 402H490V615H175Z M175 625H490V825H175Z M175 835H490V1020H175Z M175 1030H490V1255H175Z M615 170H875V355H615Z M615 365H875V535H615Z M615 885H875V1055H615Z M650 1065H875V1255H650Z M650 1265H1030V1510H650Z" />
-        <rect x="615" y="548" width="260" height="170" fill="#d7f0e9" />
-        <rect x="615" y="548" width="260" height="170" fill="none" stroke="#168269" stroke-width="4" />
-        <rect x="615" y="730" width="260" height="140" fill="#eef2f5" />
-        <path class="wall" d="M235 1265V1280 M235 1370V1510H520 M595 1510H1030V1265H875V90 M490 90V195 M615 90V195" />
-        <!-- Extend the upper room partitions to the traced exterior via the footprint clip. -->
-        <path class="wall" d="M175 170H490 M490 260V402H175 M490 402V445 M490 515V625H175 M490 625V650 M490 720V835H175 M490 835V860 M490 930V1030H175 M490 1030V1070 M490 1140V1265H175" />
-        <path class="wall" d="M615 170H875 M615 260V365H875 M615 365V400 M615 470V548H875 M615 548V580 M615 650V730H875 M615 730V815 M615 870H875 M615 885H875 M615 885V920 M615 990V1065H875 M650 1065V1100 M650 1170V1265H875" />
-        <path class="door" d="M490 260H420 M490 260A65 65 0 0 1 425 195 M490 515H420 M490 515A65 65 0 0 1 425 450 M490 720H420 M490 720A65 65 0 0 1 425 655 M490 930H420 M490 930A65 65 0 0 1 425 865 M490 1140H420 M490 1140A65 65 0 0 1 425 1075 M615 260H685 M615 260A65 65 0 0 0 680 195 M615 470H685 M615 470A65 65 0 0 0 680 405 M615 650H685 M615 650A65 65 0 0 0 680 585 M615 990H685 M615 990A65 65 0 0 0 680 925 M650 1170H720 M650 1170A65 65 0 0 0 715 1105" />
-        <path class="wall" d="M235 1370H490 M490 1265H530 M600 1265H650V1415 M650 1485V1510 M650 1265H1030" />
-        <path class="door" d="M600 1265V1335 M600 1335A70 70 0 0 1 530 1265 M595 1510V1440 M595 1440A75 75 0 0 0 520 1510 M650 1485H580 M580 1485A70 70 0 0 1 650 1415" />
-        <!-- Landing door from the approach, and the short railing beside the route. -->
-        <path class="door" d="M235 1370H325A90 90 0 0 0 235 1280 M350 1360H480" />
-        <path d="M755 1375H950V1480H755Z M785 1375V1480 M815 1375V1480 M845 1375V1480 M875 1375V1480 M905 1375V1480 M935 1375V1480" class="door" />
+        <!-- The hall turns across the far corner. The tenth upper-side door faces the main hall. -->
+        <path d="M435 -385H1225V-270H560V1325H435Z" fill="white" />
+        <path class="wall" d="M435 -255V-275 M435 -340V-385H1225V-270H560V-109" />
+        <path class="door" d="M435 -340H370A65 65 0 0 0 435 -275" />
+        <!-- Nine regular bays on each side. The upper row reaches farther into the wing. -->
+        <path class="room" d="M165 -255H435V1145H165Z M560 -109H830V1145H560Z" />
+        <path class="wall" d="M165 1145H435V1107 M435 1057V989 M165 989H435V951 M435 901V834 M165 834H435V796 M435 746V678 M165 678H435V640 M435 590V523 M165 523H435V485 M435 435V367 M165 367H435V329 M435 279V212 M165 212H435V174 M435 124V56 M165 56H435V18 M435 -32V-99 M165 -99H435V-137 M435 -187V-255 M165 -255H435" />
+        <path class="wall" d="M830 1145H560V1107 M560 1057V1006 M830 1006H560V968 M560 918V866 M830 866H560V828 M560 778V727 M830 727H560V689 M560 639V588 M830 588H560V550 M560 500V448 M830 448H560V410 M560 360V309 M830 309H560V271 M560 221V170 M830 170H560V132 M560 82V30 M830 30H560V-8 M560 -58V-109 M830 -109H560" />
+        <!-- The staircase fills the lower-right landing bay up to the first office wall. -->
+        <path class="room" d="M560 1145H1030V1510H650V1325H560Z" />
+        <path class="wall" d="M560 1145H1030V1510H595 M560 1145V1325H650V1415 M650 1485V1510" />
+        <path class="wall" d="M435 1145V1265H462 M532 1265H560 M235 1265V1280 M235 1370V1510H520 M235 1370H435" />
+        <path class="door" d="M532 1265V1335 M532 1335A70 70 0 0 1 462 1265 M595 1510V1440 M595 1440A75 75 0 0 0 520 1510 M650 1485H580 M580 1485A70 70 0 0 1 650 1415" />
+        <path class="door" d="M235 1370H325A90 90 0 0 0 235 1280 M350 1360H435" />
+        <path class="door" d="M755 1300H950V1480H755Z M785 1300V1480 M815 1300V1480 M845 1300V1480 M875 1300V1480 M905 1300V1480 M935 1300V1480" />
       </g>
     </g>
   </g>
   <g id="green-route" inkscape:groupmode="layer" inkscape:label="Itinéraire vert — modifiable">
-    <path d="M850 320L1100 400V510L1273.3 698.3L1330 755L1456.9 628.1L1468.6 639.8" fill="none" stroke="white" stroke-width="15" stroke-linejoin="round" />
-    <path d="M850 320L1100 400V510L1273.3 698.3L1330 755L1456.9 628.1L1468.6 639.8" fill="none" stroke="#24932c" stroke-width="8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)" />
+    <path d="M850 320L1100 400V530L1273.3 698.3L1320.5 745.5L1439.53 626.57L1450.78 637.82" fill="none" stroke="white" stroke-width="15" stroke-linejoin="round" />
+    <path d="M850 320L1100 400V530L1273.3 698.3L1320.5 745.5L1439.53 626.57L1450.78 637.82" fill="none" stroke="#24932c" stroke-width="8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)" />
     <g clip-path="url(#footprint-clip)">
       <g transform="matrix(.18 .18 -.18 .18 1469.5 417.5)">
-        <rect x="625" y="554" width="242" height="156" fill="#7dd05a" fill-opacity=".6" stroke="#24932c" stroke-width="8" />
+        <rect x="566" y="591" width="258" height="133" fill="#7dd05a" fill-opacity=".6" stroke="#24932c" stroke-width="8" />
       </g>
     </g>
   </g>
   <g id="labels">
     <path class="leader" d="M960 397L1084 442" />
     <text x="810" y="378" font-size="36" font-weight="bold">Entrée</text>
-    <path class="leader" d="M1489.7 665.5L1720 760L1875 825" />
+    <path class="leader" d="M1477.15 661.85L1720 760L1875 825" />
     <text x="1890" y="855" font-size="48" font-weight="bold">U-1053</text>
     <text x="650" y="1390" font-size="24" fill="#555">Schéma · Non à l’échelle</text>
   </g>
