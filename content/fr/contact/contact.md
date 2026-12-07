@@ -14,7 +14,7 @@ subtitle: ""
 
 content:
   office_map: "office-map.svg"
-  office_map_alt: "Plan vers le bureau U-1053 à l’UQAR depuis l’entrée Notre-Dame. Le tracé vert traverse le vestibule d’entrée, suit le couloir jusqu’au palier, puis tourne à gauche dans le corridor des bureaux."
+  office_map_alt: "Plan vers le bureau U-1053 à l’UQAR. Depuis la cafétéria, suivez le tracé bleu jusqu’à l’entrée de l’aile inférieure du plan. Prenez l’escalier immédiatement à droite, descendez d’un étage, puis suivez le couloir jusqu’au hall de l’entrée Notre-Dame. Suivez le tracé vert jusqu’au corridor des bureaux. Le bureau U-1053 est sur votre droite."
   # Automatically link email and phone or display as text?
   autolink: false
   

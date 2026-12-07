@@ -23,6 +23,10 @@ description, and the image alternative text in each `contact.md`.
 - `green-route` contains the white route backing, green dashed path, and office
   highlight. Hide this group for a black-and-white base. Update both copies of the
   route path when changing the route.
+- `blue-route` shows the approach from the cafeteria. The stairs are immediately
+  on the right at the lower-wing entrance. After descending one floor, the blue
+  line joins the green route inside the Notre-Dame entrance hall. The route
+  geometry is approximate.
 - `labels` contains the entrance and office callouts and the schematic caption.
 
 The footprint follows the owner-supplied Google Maps map-view screenshot. The

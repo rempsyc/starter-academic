@@ -14,7 +14,7 @@ subtitle: ""
 
 content:
   office_map: "office-map.svg"
-  office_map_alt: "Map to office U-1053 at UQAR from the Notre-Dame entrance. The green line shows the route through the entrance vestibule, along the hallway to the landing, and left into the office corridor."
+  office_map_alt: "Map to office U-1053 at UQAR. From the cafeteria, follow the blue line to the lower-wing entrance, go down one floor using the stairs immediately on your right, then follow the hallway to the Notre-Dame entrance hall. From there, follow the green line to the office corridor. U-1053 is on your right."
   # Automatically link email and phone or display as text?
   autolink: false
   
