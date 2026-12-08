@@ -66,12 +66,12 @@
     </g>
   </g>
   <g id="blue-route" inkscape:groupmode="layer" inkscape:label="From the cafeteria">
-    <path d="M2184 686L2131 635L1940 851L1750 867L1337 1357L1283 1330L1262 1310L1289 1273L952 942L1100 530" fill="none" stroke="white" stroke-width="19" stroke-linejoin="round" />
-    <path d="M2184 686L2131 635L1940 851L1750 867L1337 1357L1283 1330L1262 1310L1289 1273L952 942L1100 530" fill="none" stroke="#176bb4" stroke-width="10" stroke-dasharray="20 10" stroke-linejoin="round" />
+    <path d="M2184 686L2131 635L1940 851L1750 867L1347 1333L954 940L1100 530" fill="none" stroke="white" stroke-width="19" stroke-linejoin="round" />
+    <path d="M2184 686L2131 635L1940 851L1750 867L1347 1333L954 940L1100 530" fill="none" stroke="#176bb4" stroke-width="10" stroke-dasharray="20 10" stroke-linejoin="round" />
     <circle cx="2184" cy="686" r="10" fill="#176bb4" stroke="white" stroke-width="3" />
-    <circle cx="1262" cy="1310" r="29" fill="white" stroke="#176bb4" stroke-width="4" />
-    <path d="M1246 1299H1255V1307H1264V1315H1274V1323H1280" fill="none" stroke="#176bb4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M1290 1303L1460 1245" fill="none" stroke="#176bb4" stroke-width="2" />
+    <circle cx="1293" cy="1279" r="29" fill="white" stroke="#176bb4" stroke-width="4" />
+    <path d="M1277 1268H1286V1276H1295V1284H1305V1292H1311" fill="none" stroke="#176bb4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1321 1272L1460 1245" fill="none" stroke="#176bb4" stroke-width="2" />
     <text x="1475" y="1250" font-size="32" font-weight="bold" style="fill:#13578e">Go down one floor</text>
     <text x="2180" y="929" text-anchor="end" font-size="38" font-weight="bold" style="fill:#13578e">From the cafeteria</text>
     <path d="M1117 529L1191 405" fill="none" stroke="#176bb4" stroke-width="2" />
