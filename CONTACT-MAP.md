@@ -1,8 +1,16 @@
-# Contact-page maps
+# Pavilion U contact maps
 
-The English and French contact pages use their own `office-map.svg` in
-`content/en/contact/` and `content/fr/contact/`. The old Meyer images are no longer
-displayed. Each map links to its full-size SVG so visitors can enlarge it.
+This checkout maintains two Pavilion U maps, each in English and French.
+The personal Contact pages use `office-map.svg`, which directs visitors to
+U-1053. SAGE Lab can embed `pavilion-u-visitor-map.svg`, which also labels the
+meeting room and student office. Keep the public paths stable for embeds.
+
+- English: [pavilion-u-visitor-map.svg](https://remi-theriault.com/contact/pavilion-u-visitor-map.svg)
+- French: [pavilion-u-visitor-map.svg](https://remi-theriault.com/fr/contact/pavilion-u-visitor-map.svg)
+
+Both map versions live together in `content/en/contact/` and
+`content/fr/contact/`. If a route or the building layout changes, update both
+map versions in both languages.
 The `content.office_map` and `content.office_map_alt` fields in each `contact.md`
 are rendered by `layouts/partials/widgets/contact.html` after the written contact
 details and before the existing interactive campus map.
@@ -40,8 +48,9 @@ The corridor PDF covers only the first offices, not the entire wing. An
 owner-supplied exterior photo identifies U-1053 near the beginning of the longer
 corridor. The drawing shows nine regular bays on each side. Both rows begin
 at the wall junction beyond the stairs, and the upper row reaches farther
-into the wing. The tenth upper-side door opens into the student office from
-the same side of the main hall as the other upper offices. The hall turns
+into the wing. U-1040, the SAGE Community meeting room, is the ninth door on
+this side. The tenth upper-side door opens into U-1032, the student office,
+from the same side of the main hall as the other upper offices. The hall turns
 across the far corner. Room widths are approximate.
 
 The walkthrough step counts are 7 for the entrance hall, 23 for the first
