@@ -126,7 +126,7 @@
 
 [[redirects]]
   from = "/fr/cv.pdf"
-  to = "/cv.pdf"
+  to = "/cv_fr.pdf"
   status = 301
   force = false
 
