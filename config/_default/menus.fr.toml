@@ -53,7 +53,7 @@
 # The navbar opens absolute HTTP(S) links in a new tab.
  [[main]]
     name = "CV"
-    url = "https://remi-theriault.com/fr/cv.pdf"
+    url = "https://remi-theriault.com/cv_fr.pdf"
     weight = 70
     
  [[main]]
