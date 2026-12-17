@@ -14,6 +14,8 @@ subtitle: ""
 
 content:
   office_map: "office-map.svg"
+  campus_route_map: "pavilion-u-campus-route.svg"
+  campus_route_label: "Vous partez de la cafétéria? Consultez le trajet sur le campus."
   office_map_alt: "Plan vers le bureau U-1053 à l’UQAR. Depuis la cafétéria, suivez le tracé bleu jusqu’à l’entrée de l’aile inférieure du plan. Prenez l’escalier immédiatement à droite, descendez d’un étage, puis suivez le couloir jusqu’au hall de l’entrée Notre-Dame. Suivez le tracé vert jusqu’au corridor des bureaux. Le bureau U-1053 est sur votre droite."
   # Automatically link email and phone or display as text?
   autolink: false

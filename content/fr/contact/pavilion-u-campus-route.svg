@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1330" viewBox="0 0 900 1330" xml:lang="fr" role="img" aria-labelledby="title desc">
+  <title id="title">De la cafétéria au pavillon U</title>
+  <desc id="desc">Depuis la cafétéria, sortez du pavillon central, traversez au passage piéton et suivez le tracé bleu jusqu’à l’entrée de l’aile gauche du pavillon U. Les deux portes de l’aile droite sont fermées en raison des travaux.</desc>
+  <defs>
+    <pattern id="construction" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="11" height="11" fill="#fbedd5"/>
+      <path d="M0 0V11" stroke="#dfb875" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202d35; }
+    .road { fill: none; stroke: #e1e6e8; stroke-width: 46; stroke-linejoin: round; }
+    .walk { fill: none; stroke: #c8d0d4; stroke-width: 14; stroke-linejoin: round; }
+    .building { fill: #dce4e8; stroke: #82939d; stroke-width: 2; }
+    .leader { fill: none; stroke: #497687; stroke-width: 2; }
+    .callout { font-size: 26px; font-weight: 700; paint-order: stroke; stroke: #fbfcfd; stroke-width: 7; stroke-linejoin: round; }
+    .minor { font-size: 20px; fill: #4b5e69; paint-order: stroke; stroke: #fbfcfd; stroke-width: 6; stroke-linejoin: round; }
+  </style>
+
+  <rect width="900" height="1330" fill="white"/>
+  <text x="43" y="65" font-size="41" font-weight="700">De la cafétéria au pavillon U</text>
+  <text x="45" y="104" font-size="23" style="fill:#4b5e69">Trajet extérieur vers l’entrée de l’aile gauche</text>
+  <svg x="43" y="130" width="815" height="1110" viewBox="0 0 815 1110">
+    <rect width="815" height="1110" fill="#fbfcfd"/>
+    <g transform="matrix(0 -1 1 0 -528 3465)">
+    <!-- Simplified exterior features traced from the emailed campus plan. -->
+    <path class="road" d="M3385 540V1445 M2465 1000H2558Q2594 1000 2620 1040L2726 1190Q2740 1210 2770 1210H2850Q2920 1210 2920 1294V1445"/>
+    <path class="road" style="stroke-width:27" d="M2790 562H3350 M3115 800L3170 851L3242 831H3385 M3136 958L3230 855"/>
+    <path d="M2415 610H2445V578H2675V618H2715V1030H2670L2640 1074L2586 990L2564 969H2415Z"
+          fill="#edf0f2" stroke="#d5dde1" stroke-width="2"/>
+    <path class="walk" d="M2508 1231L2589 1157L2658 1102L2695 1073L2740 1050L2800 1028L2898 999L2919 996"/>
+    <path class="walk" style="stroke-width:8" d="M2852 1010L2876 951V895L2898 851V637L2921 622H2950"/>
+    <path d="M2898 1005H3002V1038H3120V1122H2976L2898 1112Z" fill="url(#construction)"/>
+
+    <path class="building" d="M2306 1069H2375V1250H2424L2455 1283V1311H2739V1395H2306Z"/>
+    <path class="building" d="M2756 552H2812V607H2788V626H2756Z"/>
+    <path d="M2951 583H3181L3271 675V719L3165 824L3110 774V904H3120V963H3002V1005H2919V904H3054V773H3044V750H3116V663H2951Z"
+          fill="#e0eef3" stroke="#466875" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(2657 1102) rotate(-41)" fill="#bd932e">
+      <rect x="-23" y="-13" width="5" height="26"/><rect x="-14" y="-13" width="5" height="26"/>
+      <rect x="-5" y="-13" width="5" height="26"/><rect x="4" y="-13" width="5" height="26"/>
+      <rect x="13" y="-13" width="5" height="26"/><rect x="22" y="-13" width="5" height="26"/>
+    </g>
+
+
+      <path d="M2508 1231L2589 1157L2658 1102L2695 1073L2740 1050L2800 1028L2852 1010L2876 951V895L2898 851V637L2921 622H2951" fill="none" stroke="white" stroke-width="20" stroke-linejoin="round"/>
+      <path d="M2508 1231L2589 1157L2658 1102L2695 1073L2740 1050L2800 1028L2852 1010L2876 951V895L2898 851V637L2921 622H2951" fill="none" stroke="#176bb4" stroke-width="10" stroke-dasharray="19 10" stroke-linejoin="round"/>
+      <g fill="#176bb4" stroke="white" stroke-width="3">
+        <circle cx="2508" cy="1231" r="10"/>
+        <circle cx="2951" cy="622" r="10"/>
+      </g>
+      <circle cx="2919" cy="954" r="13" fill="#fff" stroke="#96551d" stroke-width="3"/>
+      <circle cx="2960.5" cy="1005" r="13" fill="#fff" stroke="#96551d" stroke-width="3"/>
+    </g>
+    <path d="M471 498.5L483 510.5M483 498.5L471 510.5 M420 540L432 552M432 540L420 552" stroke="#96551d" stroke-width="3" stroke-linecap="round"/>
+    <text x="410" y="89" font-size="23" text-anchor="middle">Rue Notre-Dame</text>
+    <text x="171" y="293" font-size="30" font-weight="700" text-anchor="middle">Pavillon U</text>
+    <text class="minor" x="250" y="916" text-anchor="middle">Stationnement</text>
+    <path class="leader" d="M140 647H110V571L99 523"/>
+    <text class="callout" x="140" y="676">Entrée de l’aile gauche</text>
+    <text class="minor" x="140" y="703">Poursuivez avec le plan du bureau</text>
+    <path d="M489 510L533 570H572 M438 547L533 570" fill="none" stroke="#96551d" stroke-width="2"/>
+    <text class="callout" x="585" y="575" style="fill:#714216">Portes fermées</text>
+    <text class="minor" x="585" y="602">Chantier</text>
+    <path class="leader" d="M559 810L572 796"/>
+    <text class="minor" x="540" y="835" text-anchor="end">Passage piéton</text>
+    <path class="leader" d="M645 1014L679 982L694 965"/>
+    <text class="callout" x="620" y="1043" text-anchor="end">Depuis la cafétéria</text>
+    <text class="minor" x="620" y="1070" text-anchor="end">Sortie du pavillon central</text>
+  </svg>
+  <rect x="43" y="130" width="815" height="1110" fill="none" stroke="#dbe2e6" stroke-width="2"/>
+  <text x="43" y="1282" font-size="22" style="fill:#4b5e69">Schéma · Non à l’échelle</text>
+  <text x="43" y="1313" font-size="18" style="fill:#4b5e69">D’après le plan du campus et la vue satellite annotée</text>
+</svg>

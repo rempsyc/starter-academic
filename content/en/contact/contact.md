@@ -14,6 +14,8 @@ subtitle: ""
 
 content:
   office_map: "office-map.svg"
+  campus_route_map: "pavilion-u-campus-route.svg"
+  campus_route_label: "Walking from the cafeteria? View the campus route."
   office_map_alt: "Map to office U-1053 at UQAR. From the cafeteria, follow the blue line to the lower-wing entrance, go down one floor using the stairs immediately on your right, then follow the hallway to the Notre-Dame entrance hall. From there, follow the green line to the office corridor. U-1053 is on your right."
   # Automatically link email and phone or display as text?
   autolink: false

@@ -143,6 +143,10 @@
   </p>
   {{ end }}
 
+  {{ with $st.Params.content.campus_route_map }}
+  <p><a href="{{ . | safeURL }}">{{ $st.Params.content.campus_route_label }}</a></p>
+  {{ end }}
+
   {{ if and site.Params.map.provider $data.coordinates.latitude }}
   <div class="d-none">
     <input id="map-provider" value="{{ lower site.Params.map.provider }}">

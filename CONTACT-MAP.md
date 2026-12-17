@@ -14,6 +14,10 @@ map versions in both languages.
 The `content.office_map` and `content.office_map_alt` fields in each `contact.md`
 are rendered by `layouts/partials/widgets/contact.html` after the written contact
 details and before the existing interactive campus map.
+The optional `content.campus_route_map` and `content.campus_route_label` fields
+add a link below the office map. The linked `pavilion-u-campus-route.svg`
+shows the outdoor walk from the cafeteria to the left-hand wing entrance.
+Both right-hand doors are marked closed due to construction.
 
 ## Editing
 
